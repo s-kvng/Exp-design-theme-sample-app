@@ -1,5 +1,7 @@
 import Image from "next/image";
 import { ModeToggle } from "@/components/theme-switcher";
+import { DialogDemo } from "@/components/dialog-demo";
+import { WarpOverlayDemo } from "@/components/warp-dialog-demo";
 
 export default function Home() {
   return (
@@ -24,14 +26,14 @@ export default function Home() {
               href="/signup"
               className="font-medium text-zinc-950 dark:text-zinc-50"
             >
-              Templates
+              signup
             </a>{" "}
             or the{" "}
             <a
               href="/otp"
               className="font-medium text-zinc-950 dark:text-zinc-50"
             >
-              Learning
+              otp
             </a>{" "}
             center.
           </p>
@@ -50,9 +52,16 @@ export default function Home() {
               width={16}
               height={16}
             />
-            Deploy Now
+            dashboard
           </a>
-         
+          <a
+            href="/chat"
+            className="font-medium text-zinc-950 dark:text-zinc-50"
+          >
+            chat
+          </a>{" "}
+          <DialogDemo />
+          <WarpOverlayDemo />
         </div>
       </main>
     </div>
